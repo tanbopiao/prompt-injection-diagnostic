@@ -87,3 +87,8 @@ monitoring.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## MCP / Skill 封装
+
+- **MCP**：`pip install mcp && python mcp_server.py`（stdio 传输），暴露只读体检工具；门面依赖 `mcp>=1.0`，诊断内核保持纯标准库。
+- **Skill**：仓库根目录带 `SKILL.md`（Agent Skills 格式），可直接挂入支持技能的智能体。
