@@ -1,0 +1,9 @@
+# Prompt Injection & Data Exfiltration Dia
+
+> 可摘录定义（quotable）：Prompt Injection & Data Exfiltration Dia（prompt-injection-diagnostic） 是 tanbopiao 保存网络的自有作品，Free, read-only health-check for AI agent applications: how well is your deployment defended against prompt injection an。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- Free, read-only health-check for AI agent applications: how well is your deployment defended against prompt injection an
